@@ -4,7 +4,7 @@
 
 - 🛡️ Currently building a **checkpoint-based safety layer for OPC communication with a HIMA safety PLC** (Structured Text, MATLAB, Python)
 - 🏭 Interested in PLC programming, industrial communication (OPC DA/UA), functional safety and secure automation systems
-- 📊 Background in web development and data visualisation (Tableau), including a 2020 developer internship (Node.js / database work)
+- 📊 Background in web development and data visualisation (Tableau), including a 2020 developer internship (JavaScript, database work)
 - 🌍 Open to working-student and internship roles in automation, safety and industrial software
 
 ### 🛠️ Tech I work with
