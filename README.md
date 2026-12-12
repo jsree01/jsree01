@@ -9,9 +9,9 @@
 
 ### 🛠️ Tech I work with
 
-**Automation & PLC:** IEC 61131-3 Structured Text / FBD · HIMA SILworX · OPC DA · Sequential Function Charts
-**Programming:** Python · MATLAB · JavaScript · HTML/CSS · SQL
-**Data & tools:** pytest · Tableau · Git · Bootstrap · Netlify
+- **Automation & PLC:** IEC 61131-3 Structured Text / FBD · HIMA SILworX · OPC DA · Sequential Function Charts
+- **Programming:** Python · MATLAB · JavaScript · HTML/CSS · SQL
+- **Data & tools:** pytest · Tableau · Git · Bootstrap · Netlify
 
 ### 📌 Featured projects
 
