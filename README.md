@@ -4,7 +4,7 @@
 
 - 🛡️ Currently building a **checkpoint-based safety layer for OPC communication with a HIMA safety PLC** (Structured Text, MATLAB, Python)
 - 🏭 Interested in PLC programming, industrial communication (OPC DA/UA), functional safety and secure automation systems
-- 📊 Background in web development and data visualisation (Tableau)
+- 📊 Background in web development and data visualisation (Tableau), including a 2020 developer internship (Node.js / database work)
 - 🌍 Open to working-student and internship roles in automation, safety and industrial software
 
 ### 🛠️ Tech I work with
@@ -17,7 +17,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**plc-opc-checkpoint-safety**](https://github.com/jsree01/plc-opc-checkpoint-safety) | Safety state machine that detects corrupted, delayed or replayed OPC messages between a MATLAB client and a HIMatrix F20 PLC, and moves to degraded or safe operation. 67 unit tests; 420/420 simulated faults detected | Structured Text · MATLAB · Python |
+| **plc-opc-checkpoint-safety** 🔒 *(code public after final grading, Feb 2027)* | Safety state machine that detects corrupted, delayed or replayed OPC messages between a MATLAB client and a HIMatrix F20 PLC, and moves to degraded or safe operation. 67 unit tests; 420/420 simulated faults detected | Structured Text · MATLAB · Python |
 | [**viridescentx-green-india**](https://github.com/jsree01/viridescentx-green-india) | Interactive map of India's green cover and pollution by state, with an awareness chatbot. [Live demo ↗](https://vxindia.netlify.app/) | JavaScript · Bootstrap · Tableau |
 
 ### 🎓 Current focus
